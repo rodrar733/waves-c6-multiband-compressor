@@ -69,3 +69,4 @@ All C6 parameters expose automation lanes in supported hosts, so you can automat
 Waves C6 is a trademark of Waves Audio Ltd. Windows is a trademark of Microsoft Corporation. This page is an unofficial quick-start reference and is not affiliated with or endorsed by Waves Audio.
 
 <!-- m:140a527db2 -->
+
